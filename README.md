@@ -11,6 +11,10 @@ Restaurant chatbots and ordering assistants are stateless — every conversation
 
 ## The Solution
 
+
+## New Video Link (my form video was not working... pls see this one) /i have changed only this after 12am, nothing else 
+https://youtu.be/j9LnfTFskBk?si=Wo4eKnOAZgDxab6t
+
 **TasteMind** is a full restaurant website with an AI chat assistant built directly into it. The assistant uses **Cognee** as a persistent memory layer, so it:
 
 - **Remembers** allergies, diet preferences, and health-related facts a user shares in conversation
@@ -101,3 +105,4 @@ Dish suggestions from the assistant are **preference-based, not medical advice**
 ## Team
 
 - CtrlAltElite
+
