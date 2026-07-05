@@ -1,0 +1,33 @@
+# Environment variables (NEVER commit these - contain secrets)
+.env
+server/.env
+memory-service/.env
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Python
+memory-service/venv/
+memory-service/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Build outputs
+client/dist/
+client/build/
+
+# Cognee local data (don't commit local memory database)
+.cognee_system/
+.cognee/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
