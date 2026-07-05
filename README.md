@@ -100,8 +100,4 @@ Dish suggestions from the assistant are **preference-based, not medical advice**
 
 ## Team
 
-- [Your name(s) here]
-
-## Demo
-
-- [Link to demo video / live deployment, if available]
+- CtrlAltElite
